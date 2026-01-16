@@ -1,0 +1,36 @@
+.ProductSection{
+    padding: 10px;
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.ProductCards{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-right:30px;
+    margin-left:30px;
+}
+.ProductCard{
+    display: flex;
+    flex-direction: column;
+    border: solid 1px black;
+    padding: 10px;
+}
+.ProductCard p{
+    margin-top: 10px;
+}
+img{
+    width: 220px;
+}
+.ProductCard:hover{
+    border-color: black;
+    background-color: black;
+    color: white;
+}
+
+/* MobileView */
+@media screen  and (max-width:600px) {
+    
+}

@@ -1,0 +1,19 @@
+.NavBar{
+    padding: 10px;
+    height: 60px;
+    color: white;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.NavBar__pages{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
