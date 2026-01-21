@@ -1,13 +1,13 @@
 //Creating React components for NavBar
 function NavBar(){
   return(
-    <div class='NavBar'>
+    <div className='NavBar'>
       <h1>Perfumy</h1>
-      <div class='NavBar__pages'>
-        <a href="">Home |</a>
-        <a href=""> Product |</a>
-        <a href=""> About |</a>
-        <a href=""> Contact</a>
+      <div className='NavBar__pages'>
+        <a href="/">Home |</a>
+        <a href="/ProductSection"> Product |</a>
+        <a href="/About"> About |</a>
+        <a href="/contact"> Contact</a>
       </div>
     </div>
   )
